@@ -1,4 +1,4 @@
-# ComfyUI-RMBG · 接线图册
+# RMBG · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)
 
@@ -15,17 +15,7 @@
 
 工作流标识 `AILab_VRMBG`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["VRMBG (Video Background Removal)"]
-    A["images · IMAGE"] -->|必填| N
-    B["background · COMBO<br/>background_color · COLORCODE<br/>invert_output · BOOLEAN<br/>mask_blur · INT<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>MASK_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VRMBG (Video Background Removal) · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,17 +37,7 @@ flowchart LR
 
 工作流标识 `AILab_Yolo`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["YOLO Segmentation (RMBG)"]
-    A["images · IMAGE<br/>mask_count · COMBO<br/>model · COMBO"] -->|必填| N
-    B["agnostic_nms · BOOLEAN<br/>annotation_mode · COMBO<br/>background · COMBO<br/>background_color · COLORCODE<br/>另有 11 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>ANNOTATED_IMAGE · IMAGE<br/>MASK<br/>MASK_LIST · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YOLO Segmentation (RMBG) · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,17 +70,7 @@ flowchart LR
 
 工作流标识 `AILab_YoloV8`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["YOLOv8 (RMBG)"]
-    A["images · IMAGE<br/>mask_count · COMBO<br/>yolo_model · COMBO"] -->|必填| N
-    B["select_mask_index · COMBO<br/>unload_model · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["ANNOTATED_IMAGE · IMAGE<br/>MASK<br/>MASK_LIST · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YOLOv8 (RMBG) · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -119,17 +89,7 @@ flowchart LR
 
 工作流标识 `AILab_YoloV8Adv`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["YOLOv8 Adv (RMBG)"]
-    A["images · IMAGE<br/>mask_count · COMBO<br/>yolo_model · COMBO"] -->|必填| N
-    B["agnostic_nms · BOOLEAN<br/>classes · STRING<br/>conf · FLOAT<br/>device · COMBO<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["ANNOTATED_IMAGE · IMAGE<br/>MASK<br/>MASK_LIST · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YOLOv8 Adv (RMBG) · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

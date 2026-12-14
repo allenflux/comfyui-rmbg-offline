@@ -1,4 +1,4 @@
-# ComfyUI-RMBG · 接线图册
+# RMBG · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `AILab_ImageStitch`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Image Stitch (RMBG)"]
-    A["background_color · COLORCODE<br/>image1 · IMAGE<br/>match_image_size · BOOLEAN<br/>max_height · INT<br/>另有 5 项"] -->|必填| N
-    B["image2 · IMAGE<br/>image3 · IMAGE<br/>image4 · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Stitch (RMBG) 🖼️ · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -57,17 +47,7 @@ flowchart LR
 
 工作流标识 `AILab_ImageToList`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Image to List (RMBG)"]
-    A["resize_mode · COMBO"] -->|必填| N
-    B["image_1 · IMAGE<br/>image_2 · IMAGE<br/>image_3 · IMAGE<br/>image_4 · IMAGE<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>WIDTH · INT<br/>HEIGHT · INT<br/>BATCH_SIZE · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image to List (RMBG) · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,15 +69,7 @@ flowchart LR
 
 工作流标识 `AILab_ImageMaskConvert`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Image/Mask Converter (RMBG)"]
-    B["image · IMAGE<br/>mask · MASK<br/>mask_channel · COMBO"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image/Mask Converter (RMBG) 🖼️🎭 · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -113,15 +85,7 @@ flowchart LR
 
 工作流标识 `AILab_Preview`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Image/Mask Preview (RMBG)"]
-    B["image · IMAGE<br/>mask · MASK"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image/Mask Preview (RMBG) 🖼️🎭 · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,15 +102,7 @@ flowchart LR
 
 工作流标识 `AILab_LoadImage`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Load Image (RMBG)"]
-    A["image · COMBO<br/>image_path_or_URL · STRING<br/>megapixels · FLOAT<br/>resize_mode · COMBO<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Image (RMBG) 🖼️ · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +124,7 @@ flowchart LR
 
 工作流标识 `AILab_LoadImageAdvanced`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Load Image Advanced (RMBG)"]
-    A["image · COMBO<br/>image_path_or_URL · STRING<br/>mask_channel · COMBO<br/>megapixels · FLOAT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>MASK_IMAGE · IMAGE<br/>WIDTH · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Image Advanced (RMBG) 🖼️ · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -201,15 +149,7 @@ flowchart LR
 
 工作流标识 `AILab_LoadImageSimple`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Load Image Basic (RMBG)"]
-    A["image · COMBO<br/>image_path_or_URL · STRING"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Image Basic (RMBG) 🖼️ · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,17 +166,7 @@ flowchart LR
 
 工作流标识 `AILab_LoadImageBatch`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Load Image Batch (RMBG)"]
-    A["megapixels · FLOAT<br/>path_or_urls · STRING<br/>resize_mode · COMBO<br/>scale_by · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["batch_size · INT<br/>sort_method · COMBO<br/>start_from · INT"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Image Batch (RMBG) 🖼️ · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -260,17 +190,7 @@ flowchart LR
 
 工作流标识 `AILab_MaskCombiner`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Mask Combiner (RMBG)"]
-    A["mask_1 · MASK<br/>mode · COMBO"] -->|必填| N
-    B["mask_2 · MASK<br/>mask_3 · MASK<br/>mask_4 · MASK"] -->|可选| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Combiner (RMBG) 🎭 · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -287,17 +207,7 @@ flowchart LR
 
 工作流标识 `AILab_MaskEnhancer`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Mask Enhancer (RMBG)"]
-    A["mask · MASK"] -->|必填| N
-    B["fill_holes · BOOLEAN<br/>invert_output · BOOLEAN<br/>mask_blur · INT<br/>mask_offset · INT<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Enhancer (RMBG) 🎭 · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

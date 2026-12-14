@@ -1,4 +1,4 @@
-# ComfyUI-RMBG · 接线图册
+# RMBG · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `BodySegment`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["Body Segment (RMBG)"]
-    A["images · IMAGE"] -->|必填| N
-    B["Bottom-clothes · BOOLEAN<br/>Face · BOOLEAN<br/>Glasses · BOOLEAN<br/>Hair · BOOLEAN<br/>另有 14 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>MASK_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Body Segment (RMBG) · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -64,17 +54,7 @@ flowchart LR
 
 工作流标识 `ClothesSegment`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["Clothes Segment (RMBG)"]
-    A["images · IMAGE"] -->|必填| N
-    B["Background · BOOLEAN<br/>Bag · BOOLEAN<br/>Belt · BOOLEAN<br/>Dress · BOOLEAN<br/>另有 21 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>MASK_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Clothes Segment (RMBG) · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -114,15 +94,7 @@ flowchart LR
 
 工作流标识 `AILab_ColorToMask`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["Color to Mask (RMBG)"]
-    A["images · IMAGE<br/>invert · BOOLEAN<br/>mask_color · COLORCODE<br/>threshold · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Color to Mask (RMBG) 🎭 · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,17 +110,7 @@ flowchart LR
 
 工作流标识 `FaceSegment`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["Face Segment (RMBG)"]
-    A["images · IMAGE"] -->|必填| N
-    B["Earring · BOOLEAN<br/>Eyeglasses · BOOLEAN<br/>Hair · BOOLEAN<br/>Left-ear · BOOLEAN<br/>另有 18 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>MASK_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Face Segment (RMBG) · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -185,17 +147,7 @@ flowchart LR
 
 工作流标识 `FashionSegmentClothing`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["Fashion Segment (RMBG)"]
-    A["images · IMAGE"] -->|必填| N
-    B["accessories_options · ACCESSORIES_OPTIONS<br/>background · COMBO<br/>background_color · COLORCODE<br/>cape · BOOLEAN<br/>另有 22 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>MASK_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Fashion Segment (RMBG) · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -236,17 +188,7 @@ flowchart LR
 
 工作流标识 `AILab_FinegrainBoxSegment`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["Finegrain Box Segmenter (RMBG)"]
-    A["image · IMAGE"] -->|必填| N
-    B["background · COMBO<br/>background_color · COLORCODE<br/>bboxes · BBOX<br/>box_coordinates · STRING<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>MASK_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Finegrain Box Segmenter (RMBG) · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -270,17 +212,7 @@ flowchart LR
 
 工作流标识 `AILab_Florence2`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["Florence2 (RMBG)"]
-    A["attention · COMBO<br/>fill_mask · BOOLEAN<br/>image · IMAGE<br/>mode · COMBO<br/>另有 3 项"] -->|必填| N
-    B["max_new_tokens · INT<br/>output_mask_select · STRING<br/>unload_model · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>DATA · JSON<br/>BBOXES · BBOX"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Florence2 (RMBG) · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -305,17 +237,7 @@ flowchart LR
 
 工作流标识 `AILab_LamaRemover`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["Lama Remover (RMBG)"]
-    A["edge_smoothness · INT<br/>images · IMAGE<br/>masks · MASK<br/>removal_strength · INT"] -->|必填| N
-    B["unload_model · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Lama Remover (RMBG) · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -332,17 +254,7 @@ flowchart LR
 
 工作流标识 `RMBG`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["Remove Background (RMBG)"]
-    A["image · IMAGE<br/>model · COMBO"] -->|必填| N
-    B["background · COMBO<br/>background_color · COLORCODE<br/>invert_output · BOOLEAN<br/>mask_blur · INT<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>MASK_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Remove Background (RMBG) · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -367,17 +279,7 @@ flowchart LR
 
 工作流标识 `AILab_SDMatte`　·　菜单 `🧪AILab/🧽RMBG`
 
-```mermaid
-flowchart LR
-    N["SDMatte Matting (RMBG)"]
-    A["device · COMBO<br/>image · IMAGE<br/>model · COMBO<br/>process_res · INT"] -->|必填| N
-    B["background · COMBO<br/>background_color · COLORCODE<br/>invert_output · BOOLEAN<br/>mask · MASK<br/>另有 6 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>MASK_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDMatte Matting (RMBG) · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

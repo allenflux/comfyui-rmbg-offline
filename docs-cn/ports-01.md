@@ -1,4 +1,4 @@
-# ComfyUI-RMBG · 接线图册
+# RMBG · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `AILab_ReferenceLatentMask`　·　菜单 `🧪AILab/🎭Inpaint`
 
-```mermaid
-flowchart LR
-    N["Reference Latent Mask (RMBG)"]
-    A["blur · FLOAT<br/>conditioning · CONDITIONING<br/>expand · INT<br/>latent · LATENT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["CONDITIONING<br/>LATENT<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Reference Latent Mask (RMBG) 🖼️🎭 · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,17 +41,7 @@ flowchart LR
 
 工作流标识 `AILab_Canvas`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Canvas (RMBG)"]
-    A["background · COMBO<br/>background_color · COLORCODE<br/>canvas_height · INT<br/>canvas_state · STRING<br/>另有 2 项"] -->|必填| N
-    B["Background · IMAGE<br/>layer_1 · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Canvas (RMBG) · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -82,15 +64,7 @@ flowchart LR
 
 工作流标识 `AILab_CropObject`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Crop To Object (RMBG)"]
-    B["image · IMAGE<br/>mask · MASK<br/>padding · INT"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Crop To Object (RMBG) 🖼️🎭 · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -106,17 +80,7 @@ flowchart LR
 
 工作流标识 `AILab_ICLoRAConcat`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["IC LoRA Concat (RMBG)"]
-    A["custom_size · INT<br/>layout · COMBO<br/>object_image · IMAGE"] -->|必填| N
-    B["base_image · IMAGE<br/>base_mask · MASK<br/>object_mask · MASK"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>OBJECT_MASK · MASK<br/>BASE_MASK · MASK<br/>WIDTH · INT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IC LoRA Concat (RMBG) 🖼️🎭 · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,17 +104,7 @@ flowchart LR
 
 工作流标识 `AILab_ImageMaskToList`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Image and Mask to List (RMBG)"]
-    A["resize_mode · COMBO"] -->|必填| N
-    B["image_1 · IMAGE<br/>image_2 · IMAGE<br/>image_3 · IMAGE<br/>image_4 · IMAGE<br/>另有 8 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>WIDTH · INT<br/>HEIGHT · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image and Mask to List (RMBG) · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -179,17 +133,7 @@ flowchart LR
 
 工作流标识 `AILab_ImageCombiner`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Image Combiner (RMBG)"]
-    A["background · IMAGE<br/>foreground · IMAGE<br/>foreground_opacity · FLOAT<br/>foreground_scale · FLOAT<br/>另有 3 项"] -->|必填| N
-    B["foreground_mask · MASK"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Combiner (RMBG) 🖼️ · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -211,15 +155,7 @@ flowchart LR
 
 工作流标识 `AILab_ImageCompareView`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Image Compare (RMBG)"]
-    A["image1 · IMAGE<br/>image2 · IMAGE<br/>match_size · BOOLEAN<br/>mode · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>DIFF_MASK · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Compare (RMBG) 🔀🖼️ · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -238,15 +174,7 @@ flowchart LR
 
 工作流标识 `AILab_ImageCrop`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Image Crop (RMBG)"]
-    A["height · INT<br/>image · IMAGE<br/>position · COMBO<br/>split · BOOLEAN<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["CROP · IMAGE<br/>REST · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Crop (RMBG) 🖼️ · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -266,15 +194,7 @@ flowchart LR
 
 工作流标识 `AILab_ImagePreview`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Image Preview (RMBG)"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Preview (RMBG) 🖼️ · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -289,17 +209,7 @@ flowchart LR
 
 工作流标识 `AILab_ImageResize`　·　菜单 `🧪AILab/🖼️IMAGE`
 
-```mermaid
-flowchart LR
-    N["Image Resize (RMBG)"]
-    A["crop_position · COMBO<br/>custom_height · INT<br/>custom_width · INT<br/>device · COMBO<br/>另有 9 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Resize (RMBG) 🖼️🎭 · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
